@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARIA : THE MASTER THIEF</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700;800&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #140a0b; color: #f4e6c8; font-family: 'Noto Sans KR', sans-serif; word-break: keep-all; }
+  header { text-align: center; padding: 48px 20px 24px; }
+  .eyebrow { font-weight: 700; font-size: 14px; letter-spacing: 4px; color: #c8952e; }
+  h1 { font-family: 'Black Han Sans', sans-serif; font-size: clamp(48px, 12vw, 96px); line-height: 1; margin: 12px 0 4px; letter-spacing: -1px; }
+  .sub { font-family: 'Black Han Sans', sans-serif; font-size: clamp(20px, 5vw, 32px); color: #e8b54a; margin: 0; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
+  .player { position: relative; background: #000; border: 4px solid #8c1b2c; }
+  video { display: block; width: 100%; height: auto; }
+  .logline { text-align: center; font-weight: 800; font-size: clamp(18px, 4.5vw, 24px); margin: 28px 0 8px; line-height: 1.5; }
+  .synopsis { text-align: center; font-size: 16px; line-height: 1.8; color: #d9c9ab; margin: 0 auto; max-width: 640px; }
+  footer { text-align: center; font-size: 13px; line-height: 1.8; color: #a89480; padding: 24px 16px 40px; border-top: 1px solid #3a2224; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">AI와 비주얼 스토리텔링 · 5조</div>
+  <h1>MARIA</h1>
+  <p class="sub">THE MASTER THIEF</p>
+</header>
+<main>
+  <div class="player">
+    <video id="film" src="maria.mp4" controls playsinline preload="metadata"
+           controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture></video>
+  </div>
+  <p class="logline">죽은 딸이 돌아왔다, 자신의 추모 무도회에.</p>
+  <p class="synopsis">백설공주 이탈리아 이형을 ‘구원받는 공주’가 아닌<br>‘스스로 운명을 훔쳐 되찾는 도둑’의 이야기로 각색한 AI 케이퍼 무비.</p>
+</main>
+<footer>
+  민영은 · 백민선 · 이세현 · 김태희 · WEN XUELIN<br>
+  이미지 ChatGPT · Higgsfield ｜ 영상 Seedance 2.5 · Kling 4.0 ｜ 사운드 ElevenLabs ｜ 편집 Premiere Pro
+</footer>
+<script>
+  // 영상 위 우클릭(다른 이름으로 저장) 막기
+  document.getElementById('film').addEventListener('contextmenu', function (e) { e.preventDefault(); });
+</script>
+</body>
+</html>
